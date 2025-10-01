@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Scheme Switcher</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: bold;
+            color: red;
+        }
+        .color-container {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+            gap: 10px;
+        }
+        .color-box {
+            width: 70px;
+            height: 70px;
+            border: 2px solid black;
+            cursor: pointer;
+        }
+        p {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .boxes {
+            border: 2px solid black;
+            height: 5rem;
+            width: 5rem;
+        }
+        #gray { background-color: gray; }
+        #white { background-color: white; } 
+        #blue { background-color: blue; }
+        #yellow { background-color: yellow; }
+        #black{ background-color: black; }
+    </style>
+</head>
+
+<body>
+    <h2 class="heading">Color Scheme Switcher</h2>
+
+    <div class="color-container">
+        <div class="boxes" id="gray"></div>
+        <div class="boxes" id="white"></div>
+        <div class="boxes" id="blue"></div>
+        <div class="boxes" id="yellow"></div>
+        <div class="boxes" id="black"></div>
+    </div>
+
+    <p class="para">Try clicking on one of the colors above<br>
+        to change the background color of this page!</p>
+    <script src="script.js"></script>
+</body>
+
+</html>
